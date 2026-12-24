@@ -1,0 +1,10 @@
+{
+  "name": "건강관리 수첩",
+  "short_name": "건강수첩",
+  "lang": "ko",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f4c5c",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
